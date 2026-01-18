@@ -1,0 +1,10 @@
+.hover-underline:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.bordered {
+  border: 1px solid var(--lwc-colorBorder, #6b6b6b);
+  border-radius: var(--lwc-borderRadiusMedium, 1rem);
+  overflow: hidden; /* keeps the card/table corners clipped to the radius */
+}

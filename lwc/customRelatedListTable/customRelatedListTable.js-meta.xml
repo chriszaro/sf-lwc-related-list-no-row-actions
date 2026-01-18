@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <isExposed>true</isExposed>
+    <description>A custom related list table to remove item actions.</description>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="title" label="Title" required="true" type="String" description="Title of the related list" />
+            <property name="iconName" label="Icon Name" type="String" description="The displayed icon" />
+            <property name="objectApiNameCmp" label="Object API Name" required="true" type="String" description="Object API Name" />
+            <property name="fieldsInput" label="Fields (split with ,)" required="true" type="String" description="Fields split with ," />
+            <property name="relatedField" label="Lookup Field API Name" required="true" type="String" description="The lookup field api name" />
+            <property name="limit" label="Number of Records to Display" required="true" type="Integer" description="How many records to show" />
+            <property name="childRelationshipName" label="Child Relationship Name" required="true" type="String" description="The Child Relationship Name located on the Lookup field" />
+            <property name="sortField" label="Sort Field (API Name)" required="true" type="String" description="The field api name of the field you want to us for sorting" />
+            <property name="sortOrder" label="Sort Order" default="Ascending" type="String" datasource="Ascending,Descending" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

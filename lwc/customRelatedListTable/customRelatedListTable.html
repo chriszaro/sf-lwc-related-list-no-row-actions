@@ -1,0 +1,18 @@
+<template>
+    <div class="bordered">
+        <lightning-card>
+            <h3 slot="title" class="slds-m-around_small">
+                <lightning-icon icon-name={iconName} size="small"></lightning-icon>
+                <span onclick={navigateToRelatedList} class="slds-p-horizontal_small hover-underline">{fullTitle}</span>
+            </h3>
+            <template lwc:if={showViewAllButton}>
+                <div slot="footer">
+                    <span class="hover-underline" onclick={navigateToRelatedList} style="color:#81510a">View All</span>
+                </div>
+            </template>
+            <lightning-datatable key-field="id" data={data} columns={columns} hide-checkbox-column
+                show-row-number-column sorted-by={sortedBy} sorted-direction={sortDirection} onsort={handleSort}>
+            </lightning-datatable>
+        </lightning-card>
+    </div>
+</template>
